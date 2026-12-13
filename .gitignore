@@ -1,0 +1,26 @@
+# Local settings and caches
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.local2/
+.env
+.env.*
+!.env.example
+
+# Runtime data and experiment artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.safetensors
+*.gguf
+*.zip
+/fine-tuning/base/
+/fine-tuning/checkpoints/*
+!/fine-tuning/checkpoints/Qwen-LICENSE.txt
+/datasets/*
+!/datasets/README.md
+!/datasets/examples/
+/results/*
+!/results/README.md

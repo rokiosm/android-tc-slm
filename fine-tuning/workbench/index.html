@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>설계 기반 TC 워크벤치</title>
+<link rel="stylesheet" href="/app.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+<aside>
+  <a class="brand" href="/">TC 워크벤치</a>
+  <nav aria-label="기능 선택">
+    <button data-view="generate" aria-current="page">설계 자료에서 생성</button>
+    <button data-view="library">등록된 테스트 케이스 <span id="count"></span></button>
+    <a href="http://127.0.0.1:8877/local">기존 실험 대시보드 ↗</a>
+  </nav>
+  <p class="aside-note">이 Mac의 로컬 작업 공간</p>
+</aside>
+<main>
+  <section id="generate">
+    <header><h1>설계 자료에서 TC 만들기</h1><p>Figma JSON, 화면 사진, PDF 또는 앱 설명을 근거로 사용합니다.</p></header>
+    <form id="design-form" class="card">
+      <div class="fields">
+        <label>앱 이름<input id="app" required maxlength="100" placeholder="예: 예약 앱"></label>
+        <label>검증할 기능 <small>선택</small><input id="focus" maxlength="200" placeholder="예: 예약 상세 화면 열기"></label>
+      </div>
+      <label>앱 설명 <small>선택</small><textarea id="description" rows="4" maxlength="16000" placeholder="예: 예약 목록 화면에서 예약 상세 버튼을 누르면 상세 화면이 열린다."></textarea></label>
+      <label class="upload">설계 파일 <small>선택</small><input id="files" type="file" accept=".json,.png,.jpg,.jpeg,.pdf,.txt,.md" multiple><span>Figma 내보내기 JSON · PNG/JPG · PDF · TXT/MD</span></label>
+      <div class="toolbar"><button class="primary" id="generate-button" type="submit">근거 찾고 TC 생성</button><p id="status" role="status"></p></div>
+    </form>
+    <section id="review" hidden>
+      <div class="section-head"><div><h2>정제된 테스트 케이스</h2><p id="summary"></p></div><button class="primary" id="save">선택한 TC 등록</button></div>
+      <details id="model-drafts" class="draft-proposals" hidden>
+        <summary>모델이 선택한 근거와 초안 제목</summary><ul id="model-draft-list"></ul>
+      </details>
+      <div id="draft-list" class="cards"></div>
+    </section>
+  </section>
+  <section id="library" hidden>
+    <header><h1>등록된 테스트 케이스</h1><p>사전조건 · 절차 · 기대 결과와 원본 근거</p></header>
+    <div class="section-head"><label>검색<input id="search" type="search" placeholder="앱, TC 제목, 단계 검색"></label><a class="secondary" href="/api/cases.csv" download="design-tc.csv">CSV 다운로드</a></div>
+    <div id="case-list" class="cards"></div>
+  </section>
+</main>
+</div>
+</body>
+</html>
