@@ -29,6 +29,7 @@ zsh fine-tuning/workbench/Start.command
 | [datasets](datasets/README.md) | 시연용 입력과 전체 데이터 구성 |
 | [fine-tuning](fine-tuning/README.md) | 모델 설치, 워크벤치 코드, 학습·평가 진입점 |
 | [results](results/README.md) | Baseline·QLoRA·에뮬레이터 비교 요약 |
+| [TestClaw-M Runner 개발 이력](docs/testclaw-m/README.md) | 설치·기기 준비, TC 관리, 생성·재실행, 실제 검증 범위 |
 | [TestClaw-Dev 후속 연동 계획](docs/testclaw-dev/README.md) | 프로젝트 소개, Runner 구성, Dev·M 주소와 검증 계획 |
 
 전체 제출 ZIP에는 학습·평가 데이터, 자체 어댑터, 보관된 검증 증거와 발표 자료가 있습니다. 전체 실험을 재현할 때는 별도로 전달된 과제 ZIP의 디렉터리 구조를 사용합니다. 실제 앱 상태 검증과 워크벤치의 절차 정제 결과는 각각 기록합니다.

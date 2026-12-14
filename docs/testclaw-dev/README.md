@@ -13,7 +13,7 @@ Android TC SLM은 Figma 전환 주석, 이미지, PDF, 앱 설명에서 근거�
 | 환경 | 용도 | 주소 |
 | --- | --- | --- |
 | TestClaw-Dev | 후속 실험과 연동 검증을 진행할 개발 환경 | [TestClaw-Dev](https://testclaw-dev.wisestone.io) |
-| TestClaw-M | 운영 환경 주소 및 기존 TC 작성 흐름 참고 | [TestClaw-M](https://testclaw-m.wisestone.io) |
+| TestClaw-M | 운영 환경 주소와 [기존 Runner 개발 이력](../testclaw-m/README.md) | [TestClaw-M](https://testclaw-m.wisestone.io) |
 | localhost 실험 | TC·Figma·에뮬레이터 증거 조회와 설계 TC 작성 | [실험 조회 8877](http://127.0.0.1:8877/) · [워크벤치 8878](http://127.0.0.1:8878/) |
 
 예제 연동에는 검토자가 승인한 TC와 허용된 시험 자료만 사용합니다. 개인 실험의 원본 설계 파일, 학습 데이터, 저장 모델은 현재 로컬에서 관리합니다.
